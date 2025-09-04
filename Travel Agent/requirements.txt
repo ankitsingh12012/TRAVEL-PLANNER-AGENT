@@ -1,0 +1,27 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-dotenv
+crewai
+langchain >= 0.1.0
+langchain-google-genai
+google-generativeai
+google-search-results
+httpx
+tqdm
+streamlit
+serpapi
+embedchain
+pycountry
+airportsdata
+watchfiles==0.21.0
+
+## prompts in terminal
+#  uvicorn main:app --reload 
+
+##creating virtual environment
+# python -m venv .venv
+#.\.venv\Scripts\activate
+
+# use "new plan" prompt to start a fresh travel plan

@@ -1,0 +1,13 @@
+[
+  {
+    "key": "query",
+    "label": "Label",
+    "description": "Description",
+    "type": "string",
+    "required": true,
+    "value": null,
+    "inputTypes": [
+      "string"
+    ]
+  }
+]

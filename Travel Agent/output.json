@@ -1,0 +1,10 @@
+[
+  {
+    "key": "message",
+    "label": "Label",
+    "description": "Description",
+    "types": [
+      "string"
+    ]
+  }
+]
